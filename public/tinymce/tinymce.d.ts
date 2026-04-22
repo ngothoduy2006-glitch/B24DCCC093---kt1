@@ -799,7 +799,7 @@ interface NestedMenuItemInstanceApi extends CommonMenuItemInstanceApi {
     setTooltip: (tooltip: string) => void;
     setIconFill: (id: string, value: string) => void;
 }
-type MenuButtonItemTypes = NestedMenuItemContents;
+type MenuItemTypes = NestedMenuItemContents;
 type SuccessCallback$1 = (menu: string | MenuButtonItemTypes[]) => void;
 interface MenuButtonFetchContext {
     pattern: string;
@@ -823,7 +823,7 @@ interface BaseMenuButtonInstanceApi {
     setIcon: (icon: string) => void;
 }
 interface ToolbarMenuButtonSpec extends BaseMenuButtonSpec {
-    type?: 'menubutton';
+    type?: 'menu';
     onSetup?: (api: ToolbarMenuButtonInstanceApi) => (api: ToolbarMenuButtonInstanceApi) => void;
 }
 interface ToolbarMenuButtonInstanceApi extends BaseMenuButtonInstanceApi {
@@ -834,7 +834,7 @@ type SelectPredicate = (value: string) => boolean;
 type PresetTypes = 'color' | 'normal' | 'listpreview';
 type ColumnTypes$1 = number | 'auto';
 interface ToolbarSplitButtonSpec {
-    type?: 'splitbutton';
+    type?: 'split';
     tooltip?: string;
     icon?: string;
     text?: string;

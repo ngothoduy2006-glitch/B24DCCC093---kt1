@@ -1,4 +1,4 @@
-﻿export default [
+export default [
 	{
 		path: '/user',
 		layout: false,
@@ -35,6 +35,12 @@
 		name: 'RandomUser',
 		component: './RandomUser',
 		icon: 'ArrowsAltOutlined',
+	},
+	{
+		path: '/phong-hoc',
+		name: 'Phòng học',
+		component: './PhongHoc',
+		icon: 'BankOutlined',
 	},
 
 	// DANH MUC HE THONG
@@ -90,3 +96,4 @@
 		component: './exception/404',
 	},
 ];
+
